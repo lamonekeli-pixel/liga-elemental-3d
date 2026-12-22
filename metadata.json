@@ -1,0 +1,6 @@
+{
+  "name": "Liga Elemental 3D",
+  "description": "Game perang arena 3D dengan karakter Borneo FC, Persib Bandung, dan Persija Jakarta lengkap dengan elemen dan jurus pamungkas masing-masing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
